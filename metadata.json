@@ -1,0 +1,6 @@
+{
+  "name": "TokenWise",
+  "description": "TokenWise helps developers, engineering teams, and founders understand their LLM API expenses, discover cheaper models, optimize AI workloads, and calculate potential savings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
